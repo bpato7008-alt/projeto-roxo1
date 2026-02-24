@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <body>
+<html>
+  <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Resumo: Doenças</title>
+    <style>
+        :root{--bg:#f7f9fc;--card:#ffffff;--accent:#1e88e5;--muted:#6b7280}
+        body{font-family:Segoe UI, Roboto, Arial, sans-serif;background:var(--bg);color:#111;margin:0;padding:24px}
+        .container{max-width:900px;margin:0 auto}
+        header{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+        h1{font-size:1.6rem;margin:0}
+        p.lead{color:var(--muted);margin:4px 0 0}
+        .card{background:var(--card);padding:18px;border-radius:10px;box-shadow:0 1px 4px rgba(16,24,40,0.06);margin-bottom:12px}
+        h2{margin:0 0 8px;font-size:1.1rem}
+        .what,.treatment,.data{margin:6px 0}
+        .highlight{font-weight:700;padding:2px 6px;border-radius:6px;color:#fff}
+        .blue{background:#1e88e5}
+        .red{background:#e53935}
+        .green{background:#43a047}
+        .purple{background:#7b1fa2}
+        .muted{color:var(--muted)}
+        .controls{display:flex;gap:8px}
+        button{background:var(--accent);color:#fff;border:0;padding:8px 12px;border-radius:8px;cursor:pointer}
+        button.secondary{background:#6b7280}
+        /* compact view */
+        .compact .card{padding:10px}
+        .compact .detail{display:none}
+        .one-line{display:flex;justify-content:space-between;gap:12px}
+        @media (max-width:520px){.one-line{flex-direction:column;align-items:flex-start}}
+    </style>
+</head>
+<body>
+    <div class="container">
+
+            <header>
+                <div>
+                    <h1>Resumo simples — Doenças</h1>
+                    <p class="lead">Informações organizadas para trabalho escolar — fontes: INCA / Ministério da Saúde / SUS</p>
+                </div>
+                <div class="controls">
+                    <button id="toggleCompact">Resumo compacto</button>
+                    <button id="print" class="secondary">Imprimir</button>
+                </div>
+            </header>
+
+            <section class="card" style="margin-bottom:18px">
+                <h2>Sobre esta página</h2>
+                <p>Esta página reúne informações resumidas sobre algumas doenças importantes, com o objetivo de facilitar o estudo e a compreensão dos principais pontos de cada uma. Conhecer essas doenças ajuda na prevenção, no diagnóstico precoce e no respeito às pessoas que convivem com elas.</p>
+            </section>
+
+            <section class="card" style="margin-bottom:18px">
+                <h2>Tópicos Importantes</h2>
+                <ul style="margin:0 0 0 18px">
+                    <li><strong>Prevenção:</strong> Adotar hábitos saudáveis, realizar exames periódicos e buscar informações confiáveis são formas de prevenir várias doenças.</li>
+                    <li><strong>Diagnóstico:</strong> O diagnóstico precoce aumenta as chances de sucesso no tratamento. Fique atento a sintomas e procure um profissional de saúde ao notar algo diferente.</li>
+                    <li><strong>Convivência:</strong> Apoiar pessoas com doenças crônicas ou graves é fundamental. O respeito, a empatia e o combate ao preconceito fazem diferença na vida de todos.</li>
+                </ul>
+            </section>
+
+        <section id="leucemia" class="card">
+                <h2>🩺 Leucemia (doença da medula óssea)</h2>
+                <div class="detail">
+                    <p class="what"><span class="highlight blue">O que é:</span> Doença que afeta a medula óssea, onde o sangue é produzido. A <strong>leucemia é um câncer do sangue</strong>, com variações agudas e crônicas.</p>
+                    <p><strong>Sintomas:</strong> Cansaço excessivo, palidez, manchas roxas na pele, sangramentos, febre e infecções frequentes.</p>
+                    <p><strong>Fatores de risco:</strong> Exposição a radiação, contato com certos produtos químicos, histórico familiar e algumas síndromes genéticas.</p>
+                    <p><strong>Impacto:</strong> Pode afetar pessoas de todas as idades, exigindo tratamento intenso e acompanhamento médico constante.</p>
+                    <p class="treatment"><span class="highlight red">Tratamento:</span> Quimioterapia; em alguns casos, <strong>transplante de medula óssea</strong> é indicado.</p>
+                    <p class="data"><span class="highlight green">Dados oficiais:</span> Segundo o INCA, há cerca de <strong>10 mil novos casos por ano no Brasil</strong>. Em muitos casos é possível obter cura, dependendo do tipo e do tratamento.</p>
+                </div>
+                <div class="one-line muted">Leucemia — câncer do sangue. <span class="muted">(INCA: ~10.000 novos/ano)</span></div>
+        </section>
+
+        <section id="lupus" class="card">
+                <h2>🧬 Lúpus</h2>
+                <div class="detail">
+                    <p class="what"><span class="highlight purple">O que é:</span> Doença autoimune em que o sistema imunológico ataca órgãos e tecidos do próprio corpo.</p>
+                    <p><strong>Sintomas:</strong> Dores nas articulações, manchas vermelhas na pele (principalmente no rosto), febre, queda de cabelo, sensibilidade ao sol e fadiga.</p>
+                    <p><strong>Fatores de risco:</strong> Predisposição genética, fatores hormonais e exposição ao sol intenso.</p>
+                    <p><strong>Impacto:</strong> Pode afetar pele, rins, articulações, coração e outros órgãos, variando de leve a grave. Exige acompanhamento contínuo.</p>
+                    <p class="treatment"><span class="highlight red">Tratamento:</span> Não tem cura; uso de medicamentos e acompanhamento para controlar surtos e proteger órgãos.</p>
+                    <p class="data"><span class="highlight green">Dados oficiais:</span> Mais comum em mulheres, segundo o Ministério da Saúde. O impacto varia conforme órgãos afetados.</p>
+                </div>
+                <div class="one-line muted">Lúpus — doença autoimune, controlável com medicação. <span class="muted">(Mais comum em mulheres)</span></div>
+        </section>
+
+        <section id="fibromialgia" class="card">
+                <h2>💪 Fibromialgia</h2>
+                <div class="detail">
+                    <p class="what"><span class="highlight blue">O que é:</span> Condição que causa dor crônica generalizada e cansaço extremo.</p>
+                    <p><strong>Sintomas:</strong> Dores musculares por todo o corpo, fadiga, distúrbios do sono, dificuldade de concentração e sensibilidade ao toque.</p>
+                    <p><strong>Fatores de risco:</strong> Mais comum em mulheres, histórico familiar, estresse e doenças reumáticas.</p>
+                    <p><strong>Impacto:</strong> Pode prejudicar a qualidade de vida, dificultando atividades diárias e o trabalho.</p>
+                    <p class="treatment"><span class="highlight red">Tratamento:</span> Não tem cura; manejo com exercícios, fisioterapia, controle do sono e medicamentos para dor.</p>
+                    <p class="data"><span class="highlight green">Dados oficiais:</span> Afeta cerca de <strong>2% a 3% dos brasileiros</strong>, segundo levantamentos epidemiológicos.</p>
+                </div>
+                <div class="one-line muted">Fibromialgia — dor crônica e cansaço. <span class="muted">(~2–3% da população)</span></div>
+        </section>
+
+        <section id="alzheimer" class="card">
+                <h2>🧠 Alzheimer</h2>
+                <div class="detail">
+                    <p class="what"><span class="highlight purple">O que é:</span> Doença neurodegenerativa que causa perda progressiva de memória e funções cognitivas, mais comum em idosos.</p>
+                    <p><strong>Sintomas:</strong> Esquecimento frequente, dificuldade para realizar tarefas simples, confusão, mudanças de humor e comportamento.</p>
+                    <p><strong>Fatores de risco:</strong> Idade avançada, histórico familiar, sedentarismo, tabagismo e doenças cardiovasculares.</p>
+                    <p><strong>Impacto:</strong> Afeta a autonomia da pessoa, exigindo apoio constante da família e cuidadores.</p>
+                    <p class="treatment"><span class="highlight red">Tratamento:</span> Não tem cura; medicamentos e intervenções podem retardar a progressão e melhorar a qualidade de vida.</p>
+                    <p class="data"><span class="highlight green">Dados oficiais:</span> É a principal causa de demência no Brasil, segundo o Ministério da Saúde.</p>
+                </div>
+                <div class="one-line muted">Alzheimer — principal causa de demência, com perda progressiva de memória.</div>
+        </section>
+
+        <section class="card" style="margin-top:18px">
+            <h2>Dicas de Prevenção</h2>
+            <ul style="margin:0 0 0 18px">
+                <li>Tenha uma alimentação equilibrada, rica em frutas, verduras e grãos integrais.</li>
+                <li>Pratique atividades físicas regularmente.</li>
+                <li>Evite o consumo de cigarro, álcool em excesso e outras drogas.</li>
+                <li>Use protetor solar e evite exposição excessiva ao sol.</li>
+                <li>Realize exames médicos de rotina e siga as orientações dos profissionais de saúde.</li>
+                <li>Mantenha a vacinação em dia.</li>
+                <li>Cuide da saúde mental, buscando apoio quando necessário.</li>
+            </ul>
+        </section>
+
+        <footer class="muted" style="margin-top:14px">Fontes: Instituto Nacional de Câncer (INCA), Ministério da Saúde / SUS. Use estes dados como resumo escolar; consulte as páginas oficiais para informações detalhadas.</footer>
+    </div>
+
+    <script>
+        const btn = document.getElementById('toggleCompact');
+        const prt = document.getElementById('print');
+        btn.addEventListener('click', ()=>{
+            document.body.classList.toggle('compact');
+            btn.textContent = document.body.classList.contains('compact') ? 'Ver detalhado' : 'Resumo compacto';
+        });
+        prt.addEventListener('click', ()=>window.print());
+    </script>
+</body>
+</html>
